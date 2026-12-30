@@ -21,6 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/cybersecurity",
     "/services/small-business-it",
     "/services/procedures",
+    "/services/social-video",
     "/shadow-ai",
     "/cookbook",
     "/about",
