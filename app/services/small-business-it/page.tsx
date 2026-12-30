@@ -236,12 +236,11 @@ export default function SmallBusinessItPage() {
             <ScrollReveal className="flex flex-col gap-5">
               <p className={label}>Where this work starts</p>
               <p className={body}>
-                I recently stood in a small local shop with its owners, swapping
-                a switch, moving the internet box into passthrough, and building
-                the VPN they now use to reach their desks from anywhere. Their
-                last IT company still held the passwords to the server, the
-                network, and every computer. Today all of it sits in the
-                owners&apos; names, in a vault they control.
+                It often starts the same way. The company that set everything up
+                is gone, and the owner is left asking for passwords to a network
+                they already paid for. I bring those accounts into the
+                owners&apos; names, secure what&apos;s there, and leave them
+                holding the keys.
               </p>
               <p className={body}>
                 That&apos;s the heart of this service. A small business deserves to
