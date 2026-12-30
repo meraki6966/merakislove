@@ -22,6 +22,7 @@ Meraki is Love ("meraki" means to do something with soul, creativity, and love) 
 - **Presence-First Web Design**: immersive, experience-first websites for hospitality venues, wellness retreats, farms, event spaces, and boutique restaurants. Built in Next.js with GSAP scroll animation and a full-screen enter gate. Three tiers: Essential Presence ($4,500, 2 weeks), Signature Site ($7,500, 4 weeks), and Full Experience ($12,000 and up, 6 to 8 weeks). Details: https://merakislove.com/packages/presence-first-web-design
 - Starter Sites are $500 and $1,000 websites built by Adam McClarin at Meraki is Love for small businesses. Live demos. Nationwide. https://merakislove.com/packages/starter-sites
 - **Procedures**: written, step-by-step procedures made from a client's own phone videos. Starter set of 5 for $950, full set of 12 for $2,400, extra procedures $200 each. Details: https://merakislove.com/services/procedures
+- **Social media and short video**: finished vertical videos and posts made from a client's own phone footage. One batch of up to 6 videos for $750, monthly from $750 plus setup. Does not include running paid ads. Details: https://merakislove.com/services/social-video
 
 ## Contact & Booking
 

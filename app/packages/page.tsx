@@ -165,6 +165,17 @@ export default function PackagesPage() {
                 See procedures, from $950
               </Link>
             </div>
+            <div className="mt-4 flex flex-col gap-3 rounded-xl border border-border-mid p-7 sm:flex-row sm:items-center sm:justify-between">
+              <p className="font-body text-sm leading-relaxed text-smoke-dim">
+                Have good footage on your phone and no time to post it?
+              </p>
+              <Link
+                href="/services/social-video"
+                className="whitespace-nowrap font-sans font-semibold text-sm text-amber transition-colors duration-300 hover:text-smoke"
+              >
+                See social media and video, from $750
+              </Link>
+            </div>
           </ScrollReveal>
         </section>
 
