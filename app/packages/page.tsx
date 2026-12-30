@@ -152,6 +152,20 @@ export default function PackagesPage() {
               The starting door is still a project.
             </p>
           </ScrollReveal>
+
+          <ScrollReveal className="mt-8">
+            <div className="flex flex-col gap-3 rounded-xl border border-border-mid p-7 sm:flex-row sm:items-center sm:justify-between">
+              <p className="font-body text-sm leading-relaxed text-smoke-dim">
+                Need the way your business works written down for your staff?
+              </p>
+              <Link
+                href="/services/procedures"
+                className="whitespace-nowrap font-sans font-semibold text-sm text-amber transition-colors duration-300 hover:text-smoke"
+              >
+                See procedures, from $950
+              </Link>
+            </div>
+          </ScrollReveal>
         </section>
 
       </Panel>
